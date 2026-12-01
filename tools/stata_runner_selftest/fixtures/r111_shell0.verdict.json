@@ -1,0 +1,22 @@
+{
+  "log": "<fixtures>/r111_shell0.log",
+  "shell_status": 0,
+  "rcode_lines": [
+    {
+      "line": 5,
+      "code": 111
+    },
+    {
+      "line": 8,
+      "code": 111
+    }
+  ],
+  "final_stata_rc": 111,
+  "end_of_dofile_marker": true,
+  "missing_outputs": [],
+  "verdict": "FAILURE",
+  "reasons": [
+    "S3: final Stata return code r(111) (log line 8)",
+    "S4: unhandled r(#) line(s) in log: r(111) at line 5, r(111) at line 8"
+  ]
+}

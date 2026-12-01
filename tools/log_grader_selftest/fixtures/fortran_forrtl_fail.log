@@ -1,0 +1,5 @@
+native leg: ./model (cwd=code/fortran)
+ reading parameters
+forrtl: severe (24): end-of-file during read, unit 10, file params.dat
+Image              PC                Routine            Line        Source
+model              0000000000403A2B  Unknown               Unknown  Unknown

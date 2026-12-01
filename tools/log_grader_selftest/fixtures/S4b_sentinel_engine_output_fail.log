@@ -1,0 +1,7 @@
+. do "resample_leg2.do"
+. use "Data/panel.dta", clear
+. display "SILENT-NOOP-MARKER: the estimation step returned" ///
+>     " without estimating"
+SILENT-NOOP-MARKER: the estimation step returned without estimating
+
+end of do-file

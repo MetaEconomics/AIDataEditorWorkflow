@@ -1,0 +1,38 @@
+{
+  "name": "julia_loaderror_fail",
+  "engine": "julia",
+  "log": "julia_loaderror_fail.log",
+  "verdict": "FAIL",
+  "rcode": "error-line",
+  "cause": "L2/L3: 2 julia error line(s) [ERROR:], first at log line 2: ERROR: LoadError: UndefVarError: `solve_model` not defined in `Main`",
+  "reasons": [
+    "L2/L3: 2 julia error line(s) [ERROR:], first at log line 2: ERROR: LoadError: UndefVarError: `solve_model` not defined in `Main`"
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "FAIL",
+    "rcode": "error-line",
+    "line": 2,
+    "cause": "2 julia error line(s) [ERROR:], first at log line 2: ERROR: LoadError: UndefVarError: `solve_model` not defined in `Main`",
+    "hits": [
+      [
+        2,
+        "ERROR: LoadError: UndefVarError: `solve_model` not defined in `Main`"
+      ],
+      [
+        3,
+        "Stacktrace:"
+      ]
+    ],
+    "sentinel_hits": [],
+    "end_marker": null,
+    "complete": null,
+    "grammar": "julia"
+  },
+  "exit_policy": "strict"
+}

@@ -1,0 +1,4 @@
+python leg: fit.py
+standard error: 0.031 (robust)
+Error rate: 0.05 is the target; fit converged
+done

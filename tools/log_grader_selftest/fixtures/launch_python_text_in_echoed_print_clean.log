@@ -1,0 +1,4 @@
+stage checks: echoing the two guard strings this stage tests for
+print("python3: can't open file x")
+print("python3: No module named port")
+checks done: 2 guard strings echoed

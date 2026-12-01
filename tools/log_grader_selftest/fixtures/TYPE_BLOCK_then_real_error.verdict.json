@@ -1,0 +1,45 @@
+{
+  "name": "TYPE_BLOCK_then_real_error",
+  "engine": "stata",
+  "log": "TYPE_BLOCK_then_real_error.log",
+  "verdict": "FAIL",
+  "rcode": "r(111)",
+  "cause": "L2/L3: anchored r(111) at log line 11",
+  "reasons": [
+    "L2/L3: anchored r(111) at log line 11"
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "FAIL",
+    "rcode": "r(111)",
+    "line": 11,
+    "anchored": 2,
+    "wrapped": 0,
+    "end_of_do_file": false,
+    "eod_count": 1,
+    "eod_last_line": 10,
+    "tail_line": 11,
+    "self_closed": false,
+    "cause": "anchored r(111) at log line 11",
+    "hits": [
+      [
+        8,
+        "r(111);"
+      ],
+      [
+        11,
+        "r(111);"
+      ]
+    ],
+    "sentinel_hits": [],
+    "complete": false,
+    "grammar": "stata",
+    "statements": 2
+  },
+  "exit_policy": "strict"
+}

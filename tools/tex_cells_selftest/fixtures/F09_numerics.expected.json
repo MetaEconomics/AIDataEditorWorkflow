@@ -1,0 +1,385 @@
+{
+ "grid": [
+  [
+   [
+    "Form",
+    "Cell"
+   ],
+   [
+    "math minus",
+    "-0.120"
+   ],
+   [
+    "plain minus",
+    "-0.120"
+   ],
+   [
+    "unicode minus",
+    "−0.120"
+   ],
+   [
+    "en dash minus",
+    "–0.120"
+   ],
+   [
+    "thousands",
+    "12,345"
+   ],
+   [
+    "percent",
+    "0.5\\%"
+   ],
+   [
+    "e-notation",
+    "1.2e-05"
+   ],
+   [
+    "times-ten",
+    "1.2\\times 10^{-5}"
+   ],
+   [
+    "num wrapper",
+    "1.2 \\times 10^{-5}"
+   ],
+   [
+    "math stars",
+    "0.120^{**}"
+   ],
+   [
+    "superscript letter",
+    "0.120\\textsuperscript{a}"
+   ],
+   [
+    "sym stars",
+    "0.120\\sym{***}"
+   ],
+   [
+    "paren with stars",
+    "(0.030)***"
+   ],
+   [
+    "stars inside paren",
+    "(0.030***)"
+   ],
+   [
+    "bracket",
+    "[0.034]"
+   ],
+   [
+    "brace",
+    "\\{0.050\\}"
+   ],
+   [
+    "bold",
+    "0.700"
+   ],
+   [
+    "dagger",
+    "0.120^{\\dagger}"
+   ],
+   [
+    "text",
+    "n.a."
+   ],
+   [
+    "empty",
+    ""
+   ]
+  ]
+ ],
+ "ncols_spec": [
+  2
+ ],
+ "numeric": [
+  [
+   1,
+   "number",
+   "-0.120",
+   -0.12,
+   ""
+  ],
+  [
+   1,
+   "number",
+   "-0.120",
+   -0.12,
+   ""
+  ],
+  [
+   1,
+   "number",
+   "-0.120",
+   -0.12,
+   ""
+  ],
+  [
+   1,
+   "number",
+   "-0.120",
+   -0.12,
+   ""
+  ],
+  [
+   1,
+   "number",
+   "12,345",
+   12345.0,
+   ""
+  ],
+  [
+   1,
+   "number",
+   "0.5%",
+   0.5,
+   ""
+  ],
+  [
+   1,
+   "number",
+   "1.2e-05",
+   1.2e-05,
+   ""
+  ],
+  [
+   1,
+   "number",
+   "1.2\\times 10^{-5}",
+   1.2e-05,
+   ""
+  ],
+  [
+   1,
+   "number",
+   "1.2\\times 10^{-5}",
+   1.2e-05,
+   ""
+  ],
+  [
+   1,
+   "number",
+   "0.120",
+   0.12,
+   "**"
+  ],
+  [
+   1,
+   "number",
+   "0.120",
+   0.12,
+   "a"
+  ],
+  [
+   1,
+   "number",
+   "0.120",
+   0.12,
+   "***"
+  ],
+  [
+   1,
+   "paren",
+   "0.030",
+   0.03,
+   "***"
+  ],
+  [
+   1,
+   "paren",
+   "0.030",
+   0.03,
+   "***"
+  ],
+  [
+   1,
+   "bracket",
+   "0.034",
+   0.034,
+   ""
+  ],
+  [
+   1,
+   "brace",
+   "0.050",
+   0.05,
+   ""
+  ],
+  [
+   1,
+   "number",
+   "0.700",
+   0.7,
+   ""
+  ],
+  [
+   1,
+   "number",
+   "0.120",
+   0.12,
+   "\\dagger"
+  ]
+ ],
+ "blocks": [
+  {
+   "label": "math minus",
+   "head_lineno": 5,
+   "head": [
+    "math minus",
+    "-0.120"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "plain minus",
+   "head_lineno": 7,
+   "head": [
+    "plain minus",
+    "-0.120"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "unicode minus",
+   "head_lineno": 8,
+   "head": [
+    "unicode minus",
+    "−0.120"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "en dash minus",
+   "head_lineno": 9,
+   "head": [
+    "en dash minus",
+    "–0.120"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "thousands",
+   "head_lineno": 10,
+   "head": [
+    "thousands",
+    "12,345"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "percent",
+   "head_lineno": 11,
+   "head": [
+    "percent",
+    "0.5\\%"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "e-notation",
+   "head_lineno": 12,
+   "head": [
+    "e-notation",
+    "1.2e-05"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "times-ten",
+   "head_lineno": 13,
+   "head": [
+    "times-ten",
+    "1.2\\times 10^{-5}"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "num wrapper",
+   "head_lineno": 14,
+   "head": [
+    "num wrapper",
+    "1.2 \\times 10^{-5}"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "math stars",
+   "head_lineno": 15,
+   "head": [
+    "math stars",
+    "0.120^{**}"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "superscript letter",
+   "head_lineno": 16,
+   "head": [
+    "superscript letter",
+    "0.120\\textsuperscript{a}"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "sym stars",
+   "head_lineno": 17,
+   "head": [
+    "sym stars",
+    "0.120\\sym{***}"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "paren with stars",
+   "head_lineno": 18,
+   "head": [
+    "paren with stars",
+    "(0.030)***"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "stars inside paren",
+   "head_lineno": 19,
+   "head": [
+    "stars inside paren",
+    "(0.030***)"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "bracket",
+   "head_lineno": 20,
+   "head": [
+    "bracket",
+    "[0.034]"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "brace",
+   "head_lineno": 21,
+   "head": [
+    "brace",
+    "\\{0.050\\}"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "bold",
+   "head_lineno": 22,
+   "head": [
+    "bold",
+    "0.700"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "dagger",
+   "head_lineno": 23,
+   "head": [
+    "dagger",
+    "0.120^{\\dagger}"
+   ],
+   "stat_rows": []
+  }
+ ]
+}

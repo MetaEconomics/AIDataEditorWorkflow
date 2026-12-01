@@ -1,0 +1,3 @@
+run_leg: leg main_leg -> stata -b do main_leg.do (cwd=analysis)
+run_leg: the engine exited 0; log=N1_driver_clean_inner_stata_r601_fail.inner.log
+run_leg: 2 output(s) listed in the plan are present

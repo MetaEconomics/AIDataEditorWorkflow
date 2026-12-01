@@ -1,0 +1,4 @@
+LIBPATHS /opt/selftest/vintage:/opt/hostlib:/usr/lib/R/library 
+PKG purepkg 1.2-2 1.2-2 CONFORM /opt/selftest/vintage load-OK 
+Error in library(p, character.only = TRUE) : simulated crash before the summary
+Execution halted

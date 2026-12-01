@@ -1,0 +1,1 @@
+# the stub Rscript never prints this file: on a *silent* transcript it forks a sleeper into its process group, records the pid, and stalls without output

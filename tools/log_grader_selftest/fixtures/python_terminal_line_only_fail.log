@@ -1,0 +1,3 @@
+python leg: run_child.py
+child process exited
+ValueError: could not convert string to float: 'NA'

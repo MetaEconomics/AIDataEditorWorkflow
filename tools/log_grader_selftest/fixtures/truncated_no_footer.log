@@ -1,0 +1,4 @@
+. do "table1.do"
+. use "Data/analysis", clear
+. areg y x, absorb(unit) cluster(group)
+. outreg2 using "Output/table1.xls", replace

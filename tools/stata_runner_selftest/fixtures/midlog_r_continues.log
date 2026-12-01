@@ -1,0 +1,11 @@
+. do "check_case.do"
+. use "deposit/main.dta", clear
+. regress y nosuchvar
+variable nosuchvar not found
+r(111);
+
+. local next_step 2
+. display "wrapper continued past an unhandled error"
+wrapper continued past an unhandled error
+.
+end of do-file

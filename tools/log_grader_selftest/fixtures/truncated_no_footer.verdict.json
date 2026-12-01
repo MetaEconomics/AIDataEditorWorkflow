@@ -1,0 +1,36 @@
+{
+  "name": "truncated_no_footer",
+  "engine": "stata",
+  "log": "truncated_no_footer.log",
+  "verdict": "FAIL",
+  "rcode": "none",
+  "cause": "L2/L3: no 'end of do-file' line (killed or truncated run)",
+  "reasons": [
+    "L2/L3: no 'end of do-file' line (killed or truncated run)"
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "FAIL",
+    "rcode": null,
+    "line": 4,
+    "anchored": 0,
+    "wrapped": 0,
+    "end_of_do_file": false,
+    "eod_count": 0,
+    "eod_last_line": 0,
+    "tail_line": 4,
+    "self_closed": false,
+    "cause": "no 'end of do-file' line (killed or truncated run)",
+    "hits": [],
+    "sentinel_hits": [],
+    "complete": false,
+    "grammar": "stata",
+    "statements": 3
+  },
+  "exit_policy": "strict"
+}

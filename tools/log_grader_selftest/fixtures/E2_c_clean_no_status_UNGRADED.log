@@ -1,0 +1,3 @@
+native leg: ./solver (cwd=code/c)
+allocating grid 400 x 400
+solver finished: residual below tolerance

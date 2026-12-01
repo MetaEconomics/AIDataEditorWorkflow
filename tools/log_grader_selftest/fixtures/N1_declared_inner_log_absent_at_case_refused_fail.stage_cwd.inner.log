@@ -1,0 +1,7 @@
+. do "main_leg.do"
+. use "Data/analysis", clear
+. regress y x, vce(cluster unit)
+. estimates save "results/main_leg", replace
+file results/main_leg.ster saved
+
+end of do-file

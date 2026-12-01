@@ -1,0 +1,4 @@
+octave leg: solve.m (cwd=code/matlab)
+error: 'fmincon' undefined
+error: called from
+    solve at line 21 column 5

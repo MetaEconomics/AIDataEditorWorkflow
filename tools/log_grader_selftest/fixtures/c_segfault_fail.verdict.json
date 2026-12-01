@@ -1,0 +1,34 @@
+{
+  "name": "c_segfault_fail",
+  "engine": "c",
+  "log": "c_segfault_fail.log",
+  "verdict": "FAIL",
+  "rcode": "error-line",
+  "cause": "L2/L3: 1 c error line(s) [Segmentation fault], first at log line 3: Segmentation fault (core dumped)",
+  "reasons": [
+    "L2/L3: 1 c error line(s) [Segmentation fault], first at log line 3: Segmentation fault (core dumped)"
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "FAIL",
+    "rcode": "error-line",
+    "line": 3,
+    "cause": "1 c error line(s) [Segmentation fault], first at log line 3: Segmentation fault (core dumped)",
+    "hits": [
+      [
+        3,
+        "Segmentation fault (core dumped)"
+      ]
+    ],
+    "sentinel_hits": [],
+    "end_marker": null,
+    "complete": null,
+    "grammar": "c"
+  },
+  "exit_policy": "strict"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "generic_optout_exit0_pass",
+  "engine": "generic",
+  "log": "generic_optout_exit0_pass.log",
+  "verdict": "PASS",
+  "rcode": "none",
+  "cause": "no verdict: no engine vocabulary for a generic leg and no end_marker supplied; no last-resort pattern fired, no sentinel -- not a PASS (declare the engine or an end_marker so this leg can be judged from its log)",
+  "reasons": [],
+  "advisory": [
+    "--grade-by-exit opt-out in force: log-based verdict would be UNGRADED (no verdict: no engine vocabulary for a generic leg and no end_marker supplied; no last-resort pattern fired, no sentinel -- not a PASS (declare the engine or an end_marker so this leg can be judged from its log))"
+  ],
+  "shell_status": 0,
+  "graded_by": "exit code (opt-out)",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "UNGRADED",
+    "rcode": null,
+    "line": 0,
+    "cause": "no verdict: no engine vocabulary for a generic leg and no end_marker supplied; no last-resort pattern fired, no sentinel -- not a PASS (declare the engine or an end_marker so this leg can be judged from its log)",
+    "hits": [],
+    "sentinel_hits": [],
+    "end_marker": null,
+    "complete": null,
+    "grammar": "last-resort"
+  },
+  "exit_policy": "strict"
+}

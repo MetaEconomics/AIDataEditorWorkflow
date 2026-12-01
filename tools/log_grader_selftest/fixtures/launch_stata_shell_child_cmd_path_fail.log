@@ -1,0 +1,8 @@
+. do "export_leg.do"
+. shell julia export_tables.jl
+The system cannot find the path specified.
+. use "Data/analysis", clear
+. save "Data/export_inputs", replace
+file Data/export_inputs.dta saved
+
+end of do-file

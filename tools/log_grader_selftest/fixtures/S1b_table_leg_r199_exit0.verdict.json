@@ -1,0 +1,45 @@
+{
+  "name": "S1b_table_leg_r199_exit0",
+  "engine": "stata",
+  "log": "S1b_table_leg_r199_exit0.log",
+  "verdict": "FAIL",
+  "rcode": "r(199)",
+  "cause": "L2/L3: anchored r(199) at log line 8",
+  "reasons": [
+    "L2/L3: anchored r(199) at log line 8"
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "FAIL",
+    "rcode": "r(199)",
+    "line": 8,
+    "anchored": 2,
+    "wrapped": 0,
+    "end_of_do_file": false,
+    "eod_count": 1,
+    "eod_last_line": 7,
+    "tail_line": 8,
+    "self_closed": false,
+    "cause": "anchored r(199) at log line 8",
+    "hits": [
+      [
+        5,
+        "r(199);"
+      ],
+      [
+        8,
+        "r(199);"
+      ]
+    ],
+    "sentinel_hits": [],
+    "complete": false,
+    "grammar": "stata",
+    "statements": 2
+  },
+  "exit_policy": "strict"
+}

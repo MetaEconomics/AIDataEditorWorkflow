@@ -1,0 +1,8 @@
+. do "table_leg.do"
+. use "inputs/table_data", clear
+. nosuchcmd y x
+command nosuchcmd is unrecognized
+r(199);
+
+end of do-file
+r(199);

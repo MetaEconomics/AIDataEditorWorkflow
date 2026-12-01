@@ -1,0 +1,3 @@
+. do "absent_leg.do"
+file absent_leg.do not found
+r(601);

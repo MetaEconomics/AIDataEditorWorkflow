@@ -1,0 +1,34 @@
+{
+  "name": "launch_cmd_not_recognized_generic_fail",
+  "engine": "generic",
+  "log": "launch_cmd_not_recognized_generic_fail.log",
+  "verdict": "FAIL",
+  "rcode": "error-line",
+  "cause": "L2/L3: 1 last-resort error line(s) [launcher: not recognized as a command (Windows cmd)], first at log line 1: 'stata-mp' is not recognized as an internal or external command,",
+  "reasons": [
+    "L2/L3: 1 last-resort error line(s) [launcher: not recognized as a command (Windows cmd)], first at log line 1: 'stata-mp' is not recognized as an internal or external command,"
+  ],
+  "advisory": [],
+  "shell_status": null,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "FAIL",
+    "rcode": "error-line",
+    "line": 1,
+    "cause": "1 last-resort error line(s) [launcher: not recognized as a command (Windows cmd)], first at log line 1: 'stata-mp' is not recognized as an internal or external command,",
+    "hits": [
+      [
+        1,
+        "'stata-mp' is not recognized as an internal or external command,"
+      ]
+    ],
+    "sentinel_hits": [],
+    "end_marker": null,
+    "complete": null,
+    "grammar": "last-resort"
+  },
+  "exit_policy": "strict"
+}

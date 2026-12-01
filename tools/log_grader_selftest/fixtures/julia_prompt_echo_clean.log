@@ -1,0 +1,3 @@
+julia> # the string "ERROR: LoadError" in this echoed comment is not engine output
+julia> include("main.jl")
+solving model ... done

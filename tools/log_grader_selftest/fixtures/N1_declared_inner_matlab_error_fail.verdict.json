@@ -1,0 +1,62 @@
+{
+  "name": "N1_declared_inner_matlab_error_fail",
+  "engine": "matlab",
+  "log": "N1_declared_inner_matlab_error_fail.inner.log",
+  "verdict": "FAIL",
+  "rcode": "error-line",
+  "cause": "L2/L3: 2 matlab error line(s) [Error using], first at log line 1: Error using load",
+  "reasons": [
+    "L2/L3: 2 matlab error line(s) [Error using], first at log line 1: Error using load"
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "FAIL",
+    "rcode": "error-line",
+    "line": 1,
+    "cause": "2 matlab error line(s) [Error using], first at log line 1: Error using load",
+    "hits": [
+      [
+        1,
+        "Error using load"
+      ],
+      [
+        3,
+        "Error in simulations (line 9)"
+      ]
+    ],
+    "sentinel_hits": [],
+    "end_marker": null,
+    "complete": null,
+    "grammar": "matlab"
+  },
+  "exit_policy": "strict",
+  "driver": "python",
+  "driver_log": "N1_declared_inner_matlab_error_fail.log",
+  "driver_verdict": "PASS",
+  "driver_cause": "no python error line, no sentinel",
+  "driver_log_grade": {
+    "verdict": "PASS",
+    "rcode": null,
+    "line": 0,
+    "cause": "no python error line, no sentinel",
+    "hits": [],
+    "sentinel_hits": [],
+    "end_marker": null,
+    "complete": null,
+    "grammar": "python"
+  },
+  "inner_engine": "matlab",
+  "inner_log": "N1_declared_inner_matlab_error_fail.inner.log",
+  "inner_verdict": "FAIL",
+  "nested_by": "stage plan (inner_engine=matlab, inner_log)",
+  "engine_log_candidates": [
+    "N1_declared_inner_matlab_error_fail.inner.log"
+  ],
+  "dofile": null,
+  "est_min_source": null
+}

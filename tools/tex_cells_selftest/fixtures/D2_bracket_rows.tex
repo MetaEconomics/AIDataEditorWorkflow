@@ -1,0 +1,24 @@
+% Fixture D2 (synthetic): an estout table with three rows per coefficient -- the estimate,
+% the standard error in parentheses, and a randomization-inference p-value in brackets.
+% A reader that keeps an unlabelled row only when its cells are parenthesised skips every
+% bracket row, so the p-values are never censused.
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{2}{c}}
+\hline\hline
+                &\multicolumn{1}{c}{(1)}&\multicolumn{1}{c}{(2)}\\
+                &\multicolumn{1}{c}{Outcome A}&\multicolumn{1}{c}{Outcome B}\\
+\hline
+Treatment       &       0.500\sym{***}&       0.250         \\
+                &     (0.100)         &     (0.200)         \\
+                &     [0.012]         &     [0.345]         \\
+Treatment $\times$ Post&       0.300\sym{*}  &       0.150\sym{**} \\
+                &     (0.120)         &     (0.060)         \\
+                &     [0.067]         &     [0.890]         \\
+\hline
+Observations    &        2000         &        2000         \\
+\hline\hline
+\multicolumn{3}{l}{\footnotesize Standard errors in parentheses; randomization-inference $p$-values in brackets}\\
+\multicolumn{3}{l}{\footnotesize \sym{*} \(p<0.10\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}
+}

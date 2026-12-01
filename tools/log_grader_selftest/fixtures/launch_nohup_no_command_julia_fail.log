@@ -1,0 +1,2 @@
+julia leg: main.jl (cwd=code/julia)
+nohup: failed to run command 'julia': No such file or directory

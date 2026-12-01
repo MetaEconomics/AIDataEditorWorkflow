@@ -1,0 +1,38 @@
+{
+  "name": "octave_undefined_fail",
+  "engine": "octave",
+  "log": "octave_undefined_fail.log",
+  "verdict": "FAIL",
+  "rcode": "error-line",
+  "cause": "L2/L3: 2 octave error line(s) [error:], first at log line 2: error: 'fmincon' undefined",
+  "reasons": [
+    "L2/L3: 2 octave error line(s) [error:], first at log line 2: error: 'fmincon' undefined"
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "FAIL",
+    "rcode": "error-line",
+    "line": 2,
+    "cause": "2 octave error line(s) [error:], first at log line 2: error: 'fmincon' undefined",
+    "hits": [
+      [
+        2,
+        "error: 'fmincon' undefined"
+      ],
+      [
+        3,
+        "error: called from"
+      ]
+    ],
+    "sentinel_hits": [],
+    "end_marker": null,
+    "complete": null,
+    "grammar": "octave"
+  },
+  "exit_policy": "strict"
+}

@@ -1,0 +1,13 @@
+. do "analysis/master.do"
+. do "setup.do"
+. global setup_dir "setup"
+. local n_steps 3
+. nosuchinstaller, update
+command nosuchinstaller is unrecognized
+r(199);
+
+end of do-file
+r(199);
+
+end of do-file
+r(199);

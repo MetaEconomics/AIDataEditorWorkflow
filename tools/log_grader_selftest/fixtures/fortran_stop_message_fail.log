@@ -1,0 +1,3 @@
+native leg: ./model (cwd=code/fortran)
+ reading parameters
+STOP matrix not positive definite

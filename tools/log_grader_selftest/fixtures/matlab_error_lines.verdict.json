@@ -1,0 +1,38 @@
+{
+  "name": "matlab_error_lines",
+  "engine": "matlab",
+  "log": "matlab_error_lines.log",
+  "verdict": "FAIL",
+  "rcode": "error-line",
+  "cause": "L2/L3: 2 matlab error line(s) [Error using], first at log line 2: Error using load_moments (line 4)",
+  "reasons": [
+    "L2/L3: 2 matlab error line(s) [Error using], first at log line 2: Error using load_moments (line 4)"
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "FAIL",
+    "rcode": "error-line",
+    "line": 2,
+    "cause": "2 matlab error line(s) [Error using], first at log line 2: Error using load_moments (line 4)",
+    "hits": [
+      [
+        2,
+        "Error using load_moments (line 4)"
+      ],
+      [
+        4,
+        "Error in simulations (line 12)"
+      ]
+    ],
+    "sentinel_hits": [],
+    "end_marker": null,
+    "complete": null,
+    "grammar": "matlab"
+  },
+  "exit_policy": "strict"
+}

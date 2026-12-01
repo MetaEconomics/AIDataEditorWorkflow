@@ -1,0 +1,37 @@
+Package: purepkg
+Version: 1.2-2
+Depends: R (>= 3.5.0)
+Imports: stats, utils
+License: MIT + file LICENSE
+NeedsCompilation: no
+
+Package: compiledpkg
+Version: 1.7
+Depends: R (>= 3.5.0)
+Imports: stats, utils
+LinkingTo: Rcpp
+NeedsCompilation: yes
+
+Package: dupepkg
+Version: 0.8-84
+Depends: R (>= 4.0.0)
+NeedsCompilation: yes
+
+Package: dupepkg
+Version: 0.8-83
+Depends: R (>= 3.0.0), R (< 4.0.0)
+NeedsCompilation: yes
+
+Package: widepkg
+Version: 2.0-0
+Imports: firstimp, secondimp (>= 1.0),
+        thirdimp, stats
+NeedsCompilation: no
+
+Package: basepkg2
+Version: 3.1-1
+NeedsCompilation: no
+
+Package: extrapkg
+Version: 0.1
+NeedsCompilation: no

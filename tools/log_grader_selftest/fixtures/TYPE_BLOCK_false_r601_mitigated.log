@@ -1,0 +1,9 @@
+. do "type_demo.do"
+. type "readme_snippet.txt"
+NOTE: the sample error-code strings below are verbatim file content, not Stata output.
+r(601);
+end of note
+. display "type block done"
+type block done
+
+end of do-file

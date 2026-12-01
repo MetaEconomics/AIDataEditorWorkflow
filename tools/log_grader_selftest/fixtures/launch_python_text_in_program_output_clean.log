@@ -1,0 +1,3 @@
+stage tables: reading 3 input files
+example(python3: can't open file x)
+wrote results/table1.csv results/table2.csv

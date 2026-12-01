@@ -1,0 +1,8 @@
+. do "build_inputs.do"
+. shell python prepare_inputs.py
+python: command not found
+. use "Data/analysis", clear
+. save "Data/inputs", replace
+file Data/inputs.dta saved
+
+end of do-file

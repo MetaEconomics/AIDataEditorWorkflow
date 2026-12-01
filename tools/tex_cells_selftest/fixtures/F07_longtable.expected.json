@@ -1,0 +1,139 @@
+{
+ "grid": [
+  [
+   [
+    "Variable",
+    "Mean",
+    "SD"
+   ],
+   [
+    "Variable",
+    "Mean",
+    "SD"
+   ],
+   [
+    "Age",
+    "35.5",
+    "10.2"
+   ],
+   [
+    "Income",
+    "50,000",
+    "20,000"
+   ],
+   [
+    "Children",
+    "1.5",
+    "1.1"
+   ],
+   [
+    "Region_A",
+    "0.25",
+    "0.43"
+   ]
+  ]
+ ],
+ "ncols_spec": [
+  3
+ ],
+ "numeric": [
+  [
+   1,
+   "number",
+   "35.5",
+   35.5,
+   ""
+  ],
+  [
+   2,
+   "number",
+   "10.2",
+   10.2,
+   ""
+  ],
+  [
+   1,
+   "number",
+   "50,000",
+   50000.0,
+   ""
+  ],
+  [
+   2,
+   "number",
+   "20,000",
+   20000.0,
+   ""
+  ],
+  [
+   1,
+   "number",
+   "1.5",
+   1.5,
+   ""
+  ],
+  [
+   2,
+   "number",
+   "1.1",
+   1.1,
+   ""
+  ],
+  [
+   1,
+   "number",
+   "0.25",
+   0.25,
+   ""
+  ],
+  [
+   2,
+   "number",
+   "0.43",
+   0.43,
+   ""
+  ]
+ ],
+ "blocks": [
+  {
+   "label": "Age",
+   "head_lineno": 10,
+   "head": [
+    "Age",
+    "35.5",
+    "10.2"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "Income",
+   "head_lineno": 18,
+   "head": [
+    "Income",
+    "50,000",
+    "20,000"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "Children",
+   "head_lineno": 19,
+   "head": [
+    "Children",
+    "1.5",
+    "1.1"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "Region_A",
+   "head_lineno": 20,
+   "head": [
+    "Region_A",
+    "0.25",
+    "0.43"
+   ],
+   "stat_rows": []
+  }
+ ]
+}

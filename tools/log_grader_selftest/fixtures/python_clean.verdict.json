@@ -1,0 +1,27 @@
+{
+  "name": "python_clean",
+  "engine": "python",
+  "log": "python_clean.log",
+  "verdict": "PASS",
+  "rcode": "none",
+  "cause": "no python error line, no sentinel",
+  "reasons": [],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "PASS",
+    "rcode": null,
+    "line": 0,
+    "cause": "no python error line, no sentinel",
+    "hits": [],
+    "sentinel_hits": [],
+    "end_marker": null,
+    "complete": null,
+    "grammar": "python"
+  },
+  "exit_policy": "strict"
+}

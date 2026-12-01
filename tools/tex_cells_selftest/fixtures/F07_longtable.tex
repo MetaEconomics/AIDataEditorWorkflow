@@ -1,0 +1,22 @@
+% Rows spanning several physical lines; `\\[len]`, `\\*` and \tabularnewline terminators.
+\begin{longtable}[c]{lcc}
+\caption{A long table} \label{tab:long} \\
+\toprule
+Variable & Mean & SD \\
+\midrule
+\endfirsthead
+\toprule
+Variable & Mean & SD \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\endlastfoot
+Age &
+  35.5 &
+  10.2 \\[2pt]
+Income & 50,000 & 20,000 \\*
+Children & 1.5 & 1.1 \tabularnewline
+\addlinespace
+Region\_A & 0.25 & 0.43 \\
+\end{longtable}

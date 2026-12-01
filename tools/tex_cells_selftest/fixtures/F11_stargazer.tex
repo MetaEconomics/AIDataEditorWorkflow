@@ -1,0 +1,21 @@
+% A stargazer (R) table: an `@{\extracolsep{5pt}}` column spec, `\textit{}` labels,
+% `\\[-1.8ex]` spacing rows, `$^{***}$` markers and an all-empty spacer row.
+% Every row must read as a 3-cell row; the all-empty row is dropped.
+\begin{tabular}{@{\extracolsep{5pt}}lcc}
+\\[-1.8ex]\hline
+\hline \\[-1.8ex]
+ & \multicolumn{2}{c}{\textit{Dependent variable:}} \\
+\cline{2-3}
+\\[-1.8ex] & (1) & (2)\\
+\hline \\[-1.8ex]
+ x & 0.410$^{***}$ & 0.390$^{**}$ \\
+  & (0.050) & (0.150) \\
+  & & \\
+ Constant & 1.000 & 2.000 \\
+  & (0.900) & (1.100) \\
+\hline \\[-1.8ex]
+Observations & 500 & 500 \\
+\hline
+\hline \\[-1.8ex]
+\textit{Note:} & \multicolumn{2}{r}{$^{*}$p$<$0.1; $^{**}$p$<$0.05; $^{***}$p$<$0.01} \\
+\end{tabular}

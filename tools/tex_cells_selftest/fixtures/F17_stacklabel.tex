@@ -1,0 +1,19 @@
+% A bare fragment wrapped in a brace group with estout's \def\sym line, where each
+% coefficient's label sits on its own line above an unlabelled estimate row: every row is a
+% row, and the (se) / [p] rows attach to the block headed by that label.
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\hline\hline
+ & (1) & (2) \\
+\hline
+Treatment effect \\
+ & 0.500\sym{**} & 0.600 \\
+ & (0.100) & (0.200) \\
+ & [0.020] & [0.300] \\
+Placebo effect \\
+ & 0.010 & 0.020 \\
+ & (0.100) & (0.200) \\
+\hline
+Observations & 1000 & 2000 \\
+\hline\hline
+}

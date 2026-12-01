@@ -1,0 +1,69 @@
+{
+ "grid": [
+  [
+   [
+    "Label",
+    "A",
+    "B"
+   ],
+   [
+    "Alpha",
+    "1",
+    "2"
+   ],
+   [
+    "Beta",
+    "3 4",
+    "5"
+   ]
+  ]
+ ],
+ "ncols_spec": [
+  3
+ ],
+ "numeric": [
+  [
+   1,
+   "number",
+   "1",
+   1.0,
+   ""
+  ],
+  [
+   2,
+   "number",
+   "2",
+   2.0,
+   ""
+  ],
+  [
+   2,
+   "number",
+   "5",
+   5.0,
+   ""
+  ]
+ ],
+ "blocks": [
+  {
+   "label": "Alpha",
+   "head_lineno": 3,
+   "head": [
+    "Alpha",
+    "1",
+    "2"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "Beta",
+   "head_lineno": 4,
+   "head": [
+    "Beta",
+    "3 4",
+    "5"
+   ],
+   "stat_rows": []
+  }
+ ]
+}

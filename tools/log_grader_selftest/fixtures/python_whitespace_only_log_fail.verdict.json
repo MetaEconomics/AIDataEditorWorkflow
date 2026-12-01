@@ -1,0 +1,19 @@
+{
+  "name": "python_whitespace_only_log_fail",
+  "engine": "python",
+  "log": "python_whitespace_only_log_fail.log",
+  "verdict": "FAIL",
+  "rcode": "none",
+  "cause": "L1: engine log missing or empty: python_whitespace_only_log_fail.log",
+  "reasons": [
+    "L1: engine log missing or empty: python_whitespace_only_log_fail.log"
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": null,
+  "exit_policy": "strict"
+}

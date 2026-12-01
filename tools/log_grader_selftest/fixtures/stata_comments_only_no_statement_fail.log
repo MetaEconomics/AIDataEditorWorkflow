@@ -1,0 +1,5 @@
+. do "notes_only.do"
+. * every command of this leg was commented out; only these notes remain
+. // display "nothing runs here"
+.
+end of do-file

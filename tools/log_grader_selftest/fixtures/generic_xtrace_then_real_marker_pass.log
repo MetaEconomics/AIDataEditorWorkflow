@@ -1,0 +1,4 @@
++ ./stage --inputs work/
+running stage
++ echo STAGE-COMPLETE
+STAGE-COMPLETE

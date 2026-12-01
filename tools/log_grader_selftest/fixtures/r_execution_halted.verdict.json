@@ -1,0 +1,38 @@
+{
+  "name": "r_execution_halted",
+  "engine": "r",
+  "log": "r_execution_halted.log",
+  "verdict": "FAIL",
+  "rcode": "error-line",
+  "cause": "L2/L3: 2 r error line(s) [Error in], first at log line 2: Error in library(sf) : there is no package called 'sf'",
+  "reasons": [
+    "L2/L3: 2 r error line(s) [Error in], first at log line 2: Error in library(sf) : there is no package called 'sf'"
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "FAIL",
+    "rcode": "error-line",
+    "line": 2,
+    "cause": "2 r error line(s) [Error in], first at log line 2: Error in library(sf) : there is no package called 'sf'",
+    "hits": [
+      [
+        2,
+        "Error in library(sf) : there is no package called 'sf'"
+      ],
+      [
+        3,
+        "Execution halted"
+      ]
+    ],
+    "sentinel_hits": [],
+    "end_marker": null,
+    "complete": null,
+    "grammar": "r"
+  },
+  "exit_policy": "strict"
+}

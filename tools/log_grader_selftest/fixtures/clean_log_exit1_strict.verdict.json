@@ -1,0 +1,36 @@
+{
+  "name": "clean_log_exit1_strict",
+  "engine": "stata",
+  "log": "clean_log_exit1_strict.log",
+  "verdict": "FAIL",
+  "rcode": "none",
+  "cause": "E1: exit status 1 != 0",
+  "reasons": [
+    "E1: exit status 1 != 0"
+  ],
+  "advisory": [],
+  "shell_status": 1,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "PASS",
+    "rcode": null,
+    "line": 0,
+    "anchored": 0,
+    "wrapped": 0,
+    "end_of_do_file": true,
+    "eod_count": 1,
+    "eod_last_line": 6,
+    "tail_line": 6,
+    "self_closed": false,
+    "cause": "0 anchored + 0 wrapped r() lines, end of do-file at the tail, no sentinel",
+    "hits": [],
+    "sentinel_hits": [],
+    "complete": true,
+    "grammar": "stata",
+    "statements": 3
+  },
+  "exit_policy": "strict"
+}

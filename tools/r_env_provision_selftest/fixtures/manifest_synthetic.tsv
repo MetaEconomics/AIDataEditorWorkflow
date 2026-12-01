@@ -1,0 +1,8 @@
+# synthetic manifest for the selftest: no package here is real
+package	version	source	deps	note
+purepkg		snapshot		version to be resolved from the index
+compiledpkg	1.7	snapshot		pinned; equals the index
+oldpkg	2.0.8	archive	basepkg2	archived before the snapshot date; tarball from the CRAN Archive
+basestats		base		ships with R
+ghostpkg		snapshot		not in the index -> resolve must fail
+widepkg		snapshot		continuation-line Imports in the index

@@ -1,0 +1,21 @@
+LIBPATHS /opt/selftest/vintage:/opt/hostlib:/usr/lib/R/library 
+MISSING-BEFORE: purepkg compiledpkg oldpkg 
+INSTALL purepkg 1.2-2 snapshot 
+INSTALL compiledpkg 1.7 snapshot 
+INSTALL oldpkg 2.0.8 archive 
+INSTALL dep basepkg2 3.1-1 for oldpkg 
+INSTALL archive oldpkg 2.0.8 https://example.invalid/cran/2020-01-01/src/contrib/Archive/oldpkg/oldpkg_2.0.8.tar.gz 
+PINNED-ALREADY widepkg 2.0-0 /opt/hostlib 
+PKG purepkg 1.2-2 1.2-2 CONFORM /opt/selftest/vintage load-OK 
+PKG compiledpkg 1.7 1.7 CONFORM /opt/selftest/vintage load-OK 
+PKG oldpkg 2.0.8 2.0.8 CONFORM /opt/selftest/vintage load-OK 
+PKG basestats 4.4.3 - base /usr/lib/R/library load-OK 
+PKG widepkg 2.0-0 2.0-0 CONFORM /opt/hostlib load-OK 
+DEP basepkg2 3.1-1 /opt/selftest/vintage vintage needed-by oldpkg 
+DEP hostdep 0.3-1 /opt/hostlib host needed-by widepkg 
+DEP basegraphics 4.4.3 /usr/lib/R/library base needed-by purepkg 
+DEPS-UNPINNED 1: hostdep=0.3-1
+INSTALLED: purepkg compiledpkg oldpkg 
+STILL-MISSING:  
+SUMMARY conform=4 base=1 drift=0 absent=0 loadfail=0
+R R version 4.4.3 (2025-02-28) 

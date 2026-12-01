@@ -1,0 +1,36 @@
+{
+  "name": "stata_blank_echo_before_opener_fail",
+  "engine": "stata",
+  "log": "stata_blank_echo_before_opener_fail.log",
+  "verdict": "FAIL",
+  "rcode": "none",
+  "cause": "L6 no executed statement: the grammar is clean and the completion footer is present (log line 4) but no command line was echoed after the log's opener (`. do` at log line 2); a leg that executed nothing verified nothing",
+  "reasons": [
+    "L6 no executed statement: the grammar is clean and the completion footer is present (log line 4) but no command line was echoed after the log's opener (`. do` at log line 2); a leg that executed nothing verified nothing"
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "FAIL",
+    "rcode": null,
+    "line": 2,
+    "anchored": 0,
+    "wrapped": 0,
+    "end_of_do_file": true,
+    "eod_count": 1,
+    "eod_last_line": 4,
+    "tail_line": 4,
+    "self_closed": false,
+    "cause": "L6 no executed statement: the grammar is clean and the completion footer is present (log line 4) but no command line was echoed after the log's opener (`. do` at log line 2); a leg that executed nothing verified nothing",
+    "hits": [],
+    "sentinel_hits": [],
+    "complete": true,
+    "grammar": "stata",
+    "statements": 0
+  },
+  "exit_policy": "strict"
+}

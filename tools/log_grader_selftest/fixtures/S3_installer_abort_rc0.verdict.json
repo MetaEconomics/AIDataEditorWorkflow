@@ -1,0 +1,50 @@
+{
+  "name": "S3_installer_abort_rc0",
+  "engine": "stata",
+  "log": "S3_installer_abort_rc0.log",
+  "verdict": "FAIL",
+  "rcode": "r(199)",
+  "cause": "L2/L3: anchored r(199) at log line 13; L4: RUNTIME-SANITY: ran 3 s but the estimate is 24480 min (needs >= 73440 s = 5% of it); a clean-looking log after an implausibly short run is not a completion",
+  "reasons": [
+    "L2/L3: anchored r(199) at log line 13",
+    "L4: RUNTIME-SANITY: ran 3 s but the estimate is 24480 min (needs >= 73440 s = 5% of it); a clean-looking log after an implausibly short run is not a completion"
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": 3.0,
+  "est_min": 24480,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "FAIL",
+    "rcode": "r(199)",
+    "line": 13,
+    "anchored": 3,
+    "wrapped": 0,
+    "end_of_do_file": false,
+    "eod_count": 2,
+    "eod_last_line": 12,
+    "tail_line": 13,
+    "self_closed": false,
+    "cause": "anchored r(199) at log line 13",
+    "hits": [
+      [
+        7,
+        "r(199);"
+      ],
+      [
+        10,
+        "r(199);"
+      ],
+      [
+        13,
+        "r(199);"
+      ]
+    ],
+    "sentinel_hits": [],
+    "complete": false,
+    "grammar": "stata",
+    "statements": 4
+  },
+  "exit_policy": "strict"
+}

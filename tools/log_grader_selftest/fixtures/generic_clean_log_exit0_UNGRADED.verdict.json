@@ -1,0 +1,27 @@
+{
+  "name": "generic_clean_log_exit0_UNGRADED",
+  "engine": "generic",
+  "log": "generic_clean_log_exit0_UNGRADED.log",
+  "verdict": "UNGRADED",
+  "rcode": "none",
+  "cause": "no verdict: no engine vocabulary for a generic leg and no end_marker supplied; no last-resort pattern fired, no sentinel -- not a PASS (declare the engine or an end_marker so this leg can be judged from its log)",
+  "reasons": [],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "UNGRADED",
+    "rcode": null,
+    "line": 0,
+    "cause": "no verdict: no engine vocabulary for a generic leg and no end_marker supplied; no last-resort pattern fired, no sentinel -- not a PASS (declare the engine or an end_marker so this leg can be judged from its log)",
+    "hits": [],
+    "sentinel_hits": [],
+    "end_marker": null,
+    "complete": null,
+    "grammar": "last-resort"
+  },
+  "exit_policy": "strict"
+}

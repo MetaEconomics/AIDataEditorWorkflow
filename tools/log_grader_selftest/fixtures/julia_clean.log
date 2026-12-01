@@ -1,0 +1,4 @@
+julia leg: main.jl (cwd=code/julia)
+  Activating project at `code/julia`
+solving model ... done in 12.3 s
+wrote output/moments.csv

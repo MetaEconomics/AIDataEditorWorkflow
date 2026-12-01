@@ -1,0 +1,2 @@
+native leg: ./solver (cwd=code/c)
+bash: ./solver: Permission denied

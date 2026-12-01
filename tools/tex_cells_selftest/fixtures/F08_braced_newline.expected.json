@@ -1,0 +1,47 @@
+{
+ "grid": [
+  [
+   [
+    "",
+    "First line second line",
+    "Top bottom"
+   ],
+   [
+    "Estimate",
+    "0.5",
+    "0.6"
+   ]
+  ]
+ ],
+ "ncols_spec": [
+  3
+ ],
+ "numeric": [
+  [
+   1,
+   "number",
+   "0.5",
+   0.5,
+   ""
+  ],
+  [
+   2,
+   "number",
+   "0.6",
+   0.6,
+   ""
+  ]
+ ],
+ "blocks": [
+  {
+   "label": "Estimate",
+   "head_lineno": 6,
+   "head": [
+    "Estimate",
+    "0.5",
+    "0.6"
+   ],
+   "stat_rows": []
+  }
+ ]
+}

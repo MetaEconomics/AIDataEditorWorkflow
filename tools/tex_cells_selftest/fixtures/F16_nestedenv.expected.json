@@ -1,0 +1,79 @@
+{
+ "grid": [
+  [
+   [
+    "Case",
+    "a b",
+    "0.500"
+   ],
+   [
+    "Piecewise",
+    "1 & x>0 0 & x\\le 0",
+    "0.600"
+   ],
+   [
+    "Box",
+    "first second",
+    "0.700"
+   ]
+  ]
+ ],
+ "ncols_spec": [
+  3
+ ],
+ "numeric": [
+  [
+   2,
+   "number",
+   "0.500",
+   0.5,
+   ""
+  ],
+  [
+   2,
+   "number",
+   "0.600",
+   0.6,
+   ""
+  ],
+  [
+   2,
+   "number",
+   "0.700",
+   0.7,
+   ""
+  ]
+ ],
+ "blocks": [
+  {
+   "label": "Case",
+   "head_lineno": 4,
+   "head": [
+    "Case",
+    "a b",
+    "0.500"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "Piecewise",
+   "head_lineno": 6,
+   "head": [
+    "Piecewise",
+    "1 & x>0 0 & x\\le 0",
+    "0.600"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "Box",
+   "head_lineno": 7,
+   "head": [
+    "Box",
+    "first second",
+    "0.700"
+   ],
+   "stat_rows": []
+  }
+ ]
+}

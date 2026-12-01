@@ -1,0 +1,3 @@
+matlab leg: simulations.m (cwd=code/matlab)
+solving the model on 40 grid points ... converged
+wrote output/moments.csv

@@ -1,0 +1,4 @@
+. do "crash_demo.do"
+. use "Data/analysis", clear
+. display "end of do-file"
+end of do-file

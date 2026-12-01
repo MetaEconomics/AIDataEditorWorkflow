@@ -1,0 +1,53 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Anthropic, PBC. Created by Matthew D. Schwartz; code written by Claude (Anthropic) under his supervision. See NOTICE and LICENSE at the repository root.
+# tokens and Python's repr of each; unicodedata 15.0.0, Python 3.12.3
+# One row per token: its code points in hex, space separated (empty for the empty token), repr(token)
+# as the Python named on the version line above writes it, and a note. Written by
+# tools/verify/tests/pyrepr_expect.py; the selftest of every language builds each token from its code
+# points and asserts its vfy_pyrepr returns the repr column. Lines opening with # are comments; the
+# first other line is the header row.
+codepoints	repr	note
+	''	the empty token
+0070 0072 0069 006e 0074 0065 0064 002d 0073 0065	'printed-se'	a refused method token of ASCII letters and a hyphen
+002d 0078	'-x'	a refused method token opening with a hyphen
+0070 0072 0069 006e 0074 0065 0064 002d 0073 0065 003a 0069 0074 0027 0073	"printed-se:it's"	a single quote and no double quote: double quotes around the token
+0070 0072 0069 006e 0074 0065 0064 002d 0073 0065 003a 0022 0078 0022	'printed-se:"x"'	a double quote and no single quote: single quotes around the token
+0069 0074 0027 0073 0020 0022 0078 0022	'it\'s "x"'	both quotes: single quotes around the token, the single quote as \'
+0070 0072 0069 006e 0074 0065 0064 005c 0073 0065	'printed\\se'	a backslash doubled
+0070 0072 0069 006e 0074 0065 0064 002d 0073 0065 003a 0024 0053 005f 0044 0041 0054 0045	'printed-se:$S_DATE'	a dollar sign, printable: as it is (a refused method token of the fixture table)
+0061 0009 0062	'a\tb'	a tab as \t
+0061 000a 0062	'a\nb'	a line feed as \n
+0061 000d 0062	'a\rb'	a carriage return as \r
+0061 0020 0062	'a b'	a space U+0020 stays as it is
+006d 0063 0001 0073 0065	'mc\x01se'	U+0001, a control (Cc): \x01
+0061 001f 0062	'a\x1fb'	U+001F, the last C0 control: \x1f
+0061 007f 0062	'a\x7fb'	DEL U+007F (Cc): \x7f
+0061 0080 0062	'a\x80b'	U+0080, the first C1 control: \x80
+0061 0085 0062	'a\x85b'	U+0085 NEXT LINE (Cc): \x85
+0061 009f 0062	'a\x9fb'	U+009F, the last C1 control: \x9f
+006d 0063 00a0 0073 0065	'mc\xa0se'	U+00A0 NO-BREAK SPACE (Zs): \xa0
+0061 00ad 0062	'a\xadb'	U+00AD SOFT HYPHEN (Cf): \xad
+0061 00b7 0062	'a·b'	U+00B7 MIDDLE DOT, printable: as it is
+0061 0600 0062	'a\u0600b'	U+0600 ARABIC NUMBER SIGN (Cf), outside the token rule's table: \u0600
+006d 0063 0600 0073 0065	'mc\u0600se'	U+0600 inside a method head (a refused method token of the fixture table): \u0600
+0061 061c 0062	'a\u061cb'	U+061C ARABIC LETTER MARK (Cf): \u061c
+0061 1680 0062	'a\u1680b'	U+1680 OGHAM SPACE MARK (Zs): \u1680
+0061 2009 0062	'a\u2009b'	U+2009 THIN SPACE (Zs): \u2009
+0061 200b 0062	'a\u200bb'	U+200B ZERO WIDTH SPACE (Cf): \u200b
+0061 2028 0062	'a\u2028b'	U+2028 LINE SEPARATOR (Zl): \u2028
+0061 2029 0062	'a\u2029b'	U+2029 PARAGRAPH SEPARATOR (Zp): \u2029
+0061 202f 0062	'a\u202fb'	U+202F NARROW NO-BREAK SPACE (Zs): \u202f
+0061 2212 0062	'a−b'	U+2212 MINUS SIGN, printable: as it is
+0061 3000 0062	'a\u3000b'	U+3000 IDEOGRAPHIC SPACE (Zs): \u3000
+0061 e000 0062	'a\ue000b'	U+E000, a private-use code point (Co): \ue000
+006d 0063 e000 0073 0065	'mc\ue000se'	U+E000 inside a method head (a refused method token of the fixture table): \ue000
+0061 feff 0062	'a\ufeffb'	U+FEFF ZERO WIDTH NO-BREAK SPACE (Cf): \ufeff
+0061 fff9 0062	'a\ufff9b'	U+FFF9 INTERLINEAR ANNOTATION ANCHOR (Cf): \ufff9
+0061 082e 0062	'a\u082eb'	U+082E, the first unassigned code point above U+0800 (Cn): \u082e
+0061 1f600 0062	'a😀b'	U+1F600, a supplementary-plane emoji, printable: as it is
+0061 e0001 0062	'a\U000e0001b'	U+E0001 LANGUAGE TAG (Cf): \U000e0001
+0061 e0000 0062	'a\U000e0000b'	U+E0000, unassigned beyond the plane (Cn): \U000e0000
+0061 f0000 0062	'a\U000f0000b'	U+F0000, the first code point of a supplementary private-use plane (Co): \U000f0000
+0061 10ffff 0062	'a\U0010ffffb'	U+10FFFF, the last code point (Cn): \U0010ffff
+006d 0063 0600 0073 0065 003a 0069 0074 0027 0073 005c 0078	"mc\u0600se:it's\\x"	a format character, a single quote and a backslash together
+0600 e000 2028 0001	'\u0600\ue000\u2028\x01'	escaped characters alone, no printable one

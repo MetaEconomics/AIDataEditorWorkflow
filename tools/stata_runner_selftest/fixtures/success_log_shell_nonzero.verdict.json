@@ -1,0 +1,12 @@
+{
+  "log": "<fixtures>/success_log_shell_nonzero.log",
+  "shell_status": 1,
+  "rcode_lines": [],
+  "final_stata_rc": 0,
+  "end_of_dofile_marker": true,
+  "missing_outputs": [],
+  "verdict": "FAILURE",
+  "reasons": [
+    "S1: OS process exit status 1 != 0"
+  ]
+}

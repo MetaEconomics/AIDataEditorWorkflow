@@ -1,0 +1,8 @@
+. do "check_case.do"
+. use "deposit/main.dta", clear
+. summarize nosuchvar
+variable nosuchvar not found
+r(111);
+
+end of do-file
+r(111);

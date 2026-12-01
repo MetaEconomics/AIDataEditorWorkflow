@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Anthropic, PBC. Created by Matthew D. Schwartz; code written by Claude (Anthropic) under his supervision. See NOTICE and LICENSE at the repository root.
+# Case folders live OUTSIDE this repository (WORKFLOW.md phase 0). If one is
+# created inside a clone anyway, its staged-deposit slot never enters git
+# (no-payload rule):
+**/archive/
+
+# Archive payloads and articles never enter git
+*.zip
+*.pdf
+
+# Byte-code, packaging metadata, and OS junk
+__pycache__/
+*.pyc
+*.egg-info/
+.DS_Store

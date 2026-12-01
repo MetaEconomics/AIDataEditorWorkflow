@@ -1,0 +1,76 @@
+{
+ "grid": [
+  [
+   [
+    "Item",
+    "Share (\\%)",
+    "N"
+   ],
+   [
+    "Wages & salaries",
+    "45.5\\%",
+    "100"
+   ],
+   [
+    "Other_income",
+    "54.5\\%",
+    "200"
+   ]
+  ]
+ ],
+ "ncols_spec": [
+  3
+ ],
+ "numeric": [
+  [
+   1,
+   "number",
+   "45.5%",
+   45.5,
+   ""
+  ],
+  [
+   2,
+   "number",
+   "100",
+   100.0,
+   ""
+  ],
+  [
+   1,
+   "number",
+   "54.5%",
+   54.5,
+   ""
+  ],
+  [
+   2,
+   "number",
+   "200",
+   200.0,
+   ""
+  ]
+ ],
+ "blocks": [
+  {
+   "label": "Wages & salaries",
+   "head_lineno": 6,
+   "head": [
+    "Wages & salaries",
+    "45.5\\%",
+    "100"
+   ],
+   "stat_rows": []
+  },
+  {
+   "label": "Other_income",
+   "head_lineno": 7,
+   "head": [
+    "Other_income",
+    "54.5\\%",
+    "200"
+   ],
+   "stat_rows": []
+  }
+ ]
+}

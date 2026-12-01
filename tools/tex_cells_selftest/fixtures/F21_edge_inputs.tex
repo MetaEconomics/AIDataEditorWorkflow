@@ -1,0 +1,17 @@
+% Synthetic edge inputs, pinned: `\\[2pt]` terminators, a
+% `\midrule` glued before and after a data row, `&` inside a `\multicolumn` argument
+% (escaped `\&` and a raw `&` at brace depth 1), `\num{}`, `\sym{***}`, a `$-$` minus, and
+% empty cells in every position.
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{lccc}
+\toprule
+ & \multicolumn{2}{c}{Group A \& B} & (3) \\
+ & \multicolumn{2}{c}{Pre & Post} & \\
+\cmidrule(lr){2-3}
+ & (1) & (2) & \\[2pt]
+\midrule Gamma & \num{1234.5} & $-$0.250\sym{***} & \\
+ & (\num{0.100}) & & (0.300) \\[2pt]
+Delta & & $-$1{,}250 & 0.75 \\ \midrule
+Observations & 1,000 & & 2,000 \\
+\bottomrule
+\end{tabular}

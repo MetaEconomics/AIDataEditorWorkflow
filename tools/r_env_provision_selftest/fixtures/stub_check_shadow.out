@@ -1,0 +1,10 @@
+LIBPATHS /opt/shadow:/opt/selftest/vintage:/usr/lib/R/library 
+STACK-SHADOWED first=/opt/shadow expected=/opt/selftest/vintage (R_LIBS in the environment or a missing --lib dir ranks another library ahead of the vintage library; the chain would load from it)
+PKG purepkg 1.2-2 1.2-2 CONFORM /opt/selftest/vintage load-OK 
+PKG compiledpkg 1.7 1.7 CONFORM /opt/selftest/vintage load-OK 
+PKG oldpkg 2.0.8 2.0.8 CONFORM /opt/selftest/vintage load-OK 
+PKG basestats 4.4.3 - base /usr/lib/R/library load-OK 
+PKG widepkg 2.0-0 2.0-0 CONFORM /opt/hostlib load-OK 
+DEPS-UNPINNED 0: 
+SUMMARY conform=4 base=1 drift=0 absent=0 loadfail=0
+R R version 4.4.3 (2025-02-28) 

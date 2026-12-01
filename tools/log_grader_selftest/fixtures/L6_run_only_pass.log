@@ -1,0 +1,7 @@
+. run "child_leg.do"
+child_leg.do: 3 specifications estimated, estimates written to results/child_leg.csv
+      name:  <unnamed>
+       log:  L6_run_only_pass.log
+  log type:  text
+ closed on:  11 Sep 2026, 12:00:00
+-------------------------------------------------------------------------------

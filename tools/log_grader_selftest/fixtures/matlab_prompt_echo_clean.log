@@ -1,0 +1,3 @@
+>> % the string "Error using" in this echoed comment is not engine output
+>> run('simulations.m')
+done

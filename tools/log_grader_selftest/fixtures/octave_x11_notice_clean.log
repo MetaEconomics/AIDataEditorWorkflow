@@ -1,0 +1,5 @@
+octave: X11 DISPLAY environment variable not set
+octave: disabling GUI features
+octave leg: solve.m (cwd=code/matlab)
+iteration 40: residual 1.2e-09
+wrote output/solution.mat

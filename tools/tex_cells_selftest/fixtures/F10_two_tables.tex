@@ -1,0 +1,21 @@
+% Two environments in one file (a table* wrapper around a tabular, then a tabularx).
+\begin{table*}[htbp]
+\centering
+\begin{tabular}{lc}
+\toprule
+Statistic & Value \\
+\midrule
+Mean & 1.0 \\
+SD & 2.0 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{tabularx}{\textwidth}{lXX}
+\toprule
+ & Model 1 & Model 2 \\
+\midrule
+Slope & 3.0 & 4.0 \\
+ & (0.3) & (0.4) \\
+\bottomrule
+\end{tabularx}

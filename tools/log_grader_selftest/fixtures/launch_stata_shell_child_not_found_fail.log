@@ -1,0 +1,10 @@
+. do "build_inputs.do"
+. shell python3 prepare_inputs.py
+sh: 1: python3: not found
+. !del temp_inputs.dta
+sh: 1: del: not found
+. use "Data/analysis", clear
+. save "Data/inputs", replace
+file Data/inputs.dta saved
+
+end of do-file

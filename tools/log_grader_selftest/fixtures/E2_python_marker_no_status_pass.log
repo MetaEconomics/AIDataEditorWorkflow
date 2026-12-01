@@ -1,0 +1,4 @@
+python leg: build_panel.py
+reading inputs ... 12,000 rows
+wrote data/processed/panel.csv
+PORT-DONE

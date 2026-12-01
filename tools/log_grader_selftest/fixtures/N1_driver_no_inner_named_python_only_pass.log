@@ -1,0 +1,2 @@
+run_leg: leg figures -> rendering 4 figures from results/estimates.csv
+run_leg: wrote results/figure1.pdf results/figure2.pdf results/figure3.pdf results/figure4.pdf

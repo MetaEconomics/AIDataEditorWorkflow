@@ -1,0 +1,5 @@
+python leg: build_panel.py
+Traceback (most recent call last):
+  File "build_panel.py", line 8, in <module>
+    import geopandas
+ModuleNotFoundError: No module named 'geopandas'

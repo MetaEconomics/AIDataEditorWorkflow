@@ -1,0 +1,38 @@
+{
+  "name": "rc_zero_error_log_fail",
+  "engine": "python",
+  "log": "rc_zero_error_log_fail.log",
+  "verdict": "FAIL",
+  "rcode": "error-line",
+  "cause": "L2/L3: 2 python error line(s) [Traceback], first at log line 2: Traceback (most recent call last):",
+  "reasons": [
+    "L2/L3: 2 python error line(s) [Traceback], first at log line 2: Traceback (most recent call last):"
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "FAIL",
+    "rcode": "error-line",
+    "line": 2,
+    "cause": "2 python error line(s) [Traceback], first at log line 2: Traceback (most recent call last):",
+    "hits": [
+      [
+        2,
+        "Traceback (most recent call last):"
+      ],
+      [
+        5,
+        "ModuleNotFoundError: No module named 'geopandas'"
+      ]
+    ],
+    "sentinel_hits": [],
+    "end_marker": null,
+    "complete": null,
+    "grammar": "python"
+  },
+  "exit_policy": "strict"
+}

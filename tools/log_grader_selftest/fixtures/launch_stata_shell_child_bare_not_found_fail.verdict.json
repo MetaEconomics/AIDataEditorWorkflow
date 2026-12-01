@@ -1,0 +1,41 @@
+{
+  "name": "launch_stata_shell_child_bare_not_found_fail",
+  "engine": "stata",
+  "log": "launch_stata_shell_child_bare_not_found_fail.log",
+  "verdict": "FAIL",
+  "rcode": "launcher-line",
+  "cause": "L2/L3: 1 launcher-failure line(s) [launcher: command not found, no shell prefix (bash command_not_found_handle / csh / tcsh)], first at log line 3: python: command not found",
+  "reasons": [
+    "L2/L3: 1 launcher-failure line(s) [launcher: command not found, no shell prefix (bash command_not_found_handle / csh / tcsh)], first at log line 3: python: command not found"
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "FAIL",
+    "rcode": "launcher-line",
+    "line": 3,
+    "anchored": 0,
+    "wrapped": 0,
+    "end_of_do_file": true,
+    "eod_count": 1,
+    "eod_last_line": 8,
+    "tail_line": 8,
+    "self_closed": false,
+    "cause": "1 launcher-failure line(s) [launcher: command not found, no shell prefix (bash command_not_found_handle / csh / tcsh)], first at log line 3: python: command not found",
+    "hits": [
+      [
+        3,
+        "python: command not found"
+      ]
+    ],
+    "sentinel_hits": [],
+    "complete": true,
+    "grammar": "stata",
+    "statements": 3
+  },
+  "exit_policy": "strict"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "r_error_rate_clean",
+  "engine": "r",
+  "log": "r_error_rate_clean.log",
+  "verdict": "PASS",
+  "rcode": "none",
+  "cause": "no r error line, no sentinel",
+  "reasons": [],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "PASS",
+    "rcode": null,
+    "line": 0,
+    "cause": "no r error line, no sentinel",
+    "hits": [],
+    "sentinel_hits": [],
+    "end_marker": null,
+    "complete": null,
+    "grammar": "r"
+  },
+  "exit_policy": "strict"
+}

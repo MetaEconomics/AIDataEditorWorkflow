@@ -1,0 +1,8 @@
+. do "figure_leg.do"
+. capture cd "work"
+. use "inputs/figure_data", clear
+file inputs/figure_data.dta not found
+r(601);
+
+end of do-file
+r(601);

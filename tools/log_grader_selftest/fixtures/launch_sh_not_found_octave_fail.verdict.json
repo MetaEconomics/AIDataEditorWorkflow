@@ -1,0 +1,34 @@
+{
+  "name": "launch_sh_not_found_octave_fail",
+  "engine": "octave",
+  "log": "launch_sh_not_found_octave_fail.log",
+  "verdict": "FAIL",
+  "rcode": "error-line",
+  "cause": "L2/L3: 1 octave error line(s) [launcher: not found / cannot start (sh)], first at log line 2: sh: 1: octave-cli: not found",
+  "reasons": [
+    "L2/L3: 1 octave error line(s) [launcher: not found / cannot start (sh)], first at log line 2: sh: 1: octave-cli: not found"
+  ],
+  "advisory": [],
+  "shell_status": null,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "FAIL",
+    "rcode": "error-line",
+    "line": 2,
+    "cause": "1 octave error line(s) [launcher: not found / cannot start (sh)], first at log line 2: sh: 1: octave-cli: not found",
+    "hits": [
+      [
+        2,
+        "sh: 1: octave-cli: not found"
+      ]
+    ],
+    "sentinel_hits": [],
+    "end_marker": null,
+    "complete": null,
+    "grammar": "octave"
+  },
+  "exit_policy": "strict"
+}

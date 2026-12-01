@@ -1,0 +1,11 @@
+. do "resample_leg.do"
+. * The next lines quote this leg's sentinel text in a comment, so the engine echoes it
+. *     back on `. *` lines (an echo, not engine output):
+. *         "SILENT-NOOP-MARKER: the estimation step returned without estimating"
+. *     an anchored sentinel must not fire on these lines.
+. use "Data/panel.dta", clear
+. regress y x, vce(cluster region)
+. estimates save "results/resample_leg", replace
+file results/resample_leg.ster saved
+
+end of do-file

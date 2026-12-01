@@ -1,0 +1,3 @@
+native leg: ./solver (cwd=code/c)
+solver: grid.c:88: build_grid: Assertion `n > 0' failed.
+Aborted (core dumped)

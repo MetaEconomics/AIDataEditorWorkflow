@@ -1,0 +1,2 @@
+native leg: ./model (cwd=code/fortran)
+bash: ./model: cannot execute binary file: Exec format error

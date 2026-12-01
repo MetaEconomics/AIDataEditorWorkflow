@@ -1,0 +1,11 @@
+. do "type_demo2.do"
+. type "readme_snippet.txt"
+NOTE: the sample error-code strings below are verbatim file content, not Stata output.
+r(601);
+end of note
+. use "Data/missing_dataset", clear
+file Data/missing_dataset.dta not found
+r(111);
+
+end of do-file
+r(111);

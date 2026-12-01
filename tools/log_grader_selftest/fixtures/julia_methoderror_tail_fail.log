@@ -1,0 +1,6 @@
+julia leg: sim.jl (cwd=code/julia)
+MethodError: no method matching +(::Vector{Float64}, ::Float64)
+Closest candidates are:
+  +(::Any, ::Any, ::Any, ::Any...)
+Stacktrace:
+ [1] simulate(n::Int64)

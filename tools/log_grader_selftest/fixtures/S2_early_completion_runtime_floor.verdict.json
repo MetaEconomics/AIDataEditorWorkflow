@@ -1,0 +1,36 @@
+{
+  "name": "S2_early_completion_runtime_floor",
+  "engine": "stata",
+  "log": "S2_early_completion_runtime_floor.log",
+  "verdict": "FAIL",
+  "rcode": "none",
+  "cause": "L4: RUNTIME-SANITY: ran 1080 s but the estimate is 1560 min (needs >= 4680 s = 5% of it); a clean-looking log after an implausibly short run is not a completion",
+  "reasons": [
+    "L4: RUNTIME-SANITY: ran 1080 s but the estimate is 1560 min (needs >= 4680 s = 5% of it); a clean-looking log after an implausibly short run is not a completion"
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": 1080.0,
+  "est_min": 1560,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "PASS",
+    "rcode": null,
+    "line": 0,
+    "anchored": 0,
+    "wrapped": 0,
+    "end_of_do_file": true,
+    "eod_count": 2,
+    "eod_last_line": 15,
+    "tail_line": 15,
+    "self_closed": false,
+    "cause": "0 anchored + 0 wrapped r() lines, end of do-file at the tail, no sentinel",
+    "hits": [],
+    "sentinel_hits": [],
+    "complete": true,
+    "grammar": "stata",
+    "statements": 7
+  },
+  "exit_policy": "strict"
+}

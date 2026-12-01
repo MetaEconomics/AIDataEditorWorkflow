@@ -1,0 +1,3 @@
+. do "check_case.do"
+. use "deposit/main.dta", clear
+. graph combine g1 g2, saving(fig1)

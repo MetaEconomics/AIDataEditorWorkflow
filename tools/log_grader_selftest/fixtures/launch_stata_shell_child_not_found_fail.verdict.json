@@ -1,0 +1,41 @@
+{
+  "name": "launch_stata_shell_child_not_found_fail",
+  "engine": "stata",
+  "log": "launch_stata_shell_child_not_found_fail.log",
+  "verdict": "FAIL",
+  "rcode": "launcher-line",
+  "cause": "L2/L3: 1 launcher-failure line(s) [launcher: not found / cannot start (sh)], first at log line 3: sh: 1: python3: not found",
+  "reasons": [
+    "L2/L3: 1 launcher-failure line(s) [launcher: not found / cannot start (sh)], first at log line 3: sh: 1: python3: not found"
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "FAIL",
+    "rcode": "launcher-line",
+    "line": 3,
+    "anchored": 0,
+    "wrapped": 0,
+    "end_of_do_file": true,
+    "eod_count": 1,
+    "eod_last_line": 10,
+    "tail_line": 10,
+    "self_closed": false,
+    "cause": "1 launcher-failure line(s) [launcher: not found / cannot start (sh)], first at log line 3: sh: 1: python3: not found",
+    "hits": [
+      [
+        3,
+        "sh: 1: python3: not found"
+      ]
+    ],
+    "sentinel_hits": [],
+    "complete": true,
+    "grammar": "stata",
+    "statements": 4
+  },
+  "exit_policy": "strict"
+}

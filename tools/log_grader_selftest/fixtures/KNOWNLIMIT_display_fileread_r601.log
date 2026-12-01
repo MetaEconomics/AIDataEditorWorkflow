@@ -1,0 +1,8 @@
+. do "display_fileread.do"
+. file open fh using "readme_snippet.txt", read text
+. file read fh line
+. display "`line'"
+r(601);
+. file close fh
+
+end of do-file

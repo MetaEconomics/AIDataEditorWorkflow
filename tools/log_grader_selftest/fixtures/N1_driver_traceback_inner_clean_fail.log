@@ -1,0 +1,6 @@
+run_leg: leg main_leg -> stata -b do main_leg.do (cwd=analysis)
+run_leg: the engine exited 0; log=N1_driver_traceback_inner_clean_fail.inner.log
+Traceback (most recent call last):
+  File "port/run_leg.py", line 88, in <module>
+    copy_outputs(plan["outputs"])
+KeyError: 'outputs'

@@ -1,0 +1,14 @@
+{
+  "log": "<fixtures>/missing_required_output.log",
+  "shell_status": 0,
+  "rcode_lines": [],
+  "final_stata_rc": 0,
+  "end_of_dofile_marker": true,
+  "missing_outputs": [
+    "<fixtures>/missing_required_output_absent_output.json"
+  ],
+  "verdict": "FAILURE",
+  "reasons": [
+    "S5: expected output missing/empty: ['<fixtures>/missing_required_output_absent_output.json']"
+  ]
+}

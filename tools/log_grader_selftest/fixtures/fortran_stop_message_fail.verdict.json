@@ -1,0 +1,34 @@
+{
+  "name": "fortran_stop_message_fail",
+  "engine": "fortran",
+  "log": "fortran_stop_message_fail.log",
+  "verdict": "FAIL",
+  "rcode": "error-line",
+  "cause": "L2/L3: 1 fortran error line(s) [STOP <nonzero code or message>], first at log line 3: STOP matrix not positive definite",
+  "reasons": [
+    "L2/L3: 1 fortran error line(s) [STOP <nonzero code or message>], first at log line 3: STOP matrix not positive definite"
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "FAIL",
+    "rcode": "error-line",
+    "line": 3,
+    "cause": "1 fortran error line(s) [STOP <nonzero code or message>], first at log line 3: STOP matrix not positive definite",
+    "hits": [
+      [
+        3,
+        "STOP matrix not positive definite"
+      ]
+    ],
+    "sentinel_hits": [],
+    "end_marker": null,
+    "complete": null,
+    "grammar": "fortran"
+  },
+  "exit_policy": "strict"
+}

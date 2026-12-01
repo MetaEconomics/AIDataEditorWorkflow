@@ -1,0 +1,12 @@
+{
+  "log": "<fixtures>/truncated_log_endmarker.log",
+  "shell_status": 0,
+  "rcode_lines": [],
+  "final_stata_rc": 0,
+  "end_of_dofile_marker": false,
+  "missing_outputs": [],
+  "verdict": "FAILURE",
+  "reasons": [
+    "S6: log lacks 'end of do-file' marker (possible truncation)"
+  ]
+}

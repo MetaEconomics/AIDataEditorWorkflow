@@ -1,0 +1,50 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Anthropic, PBC. Created by Matthew D. Schwartz; code written by Claude (Anthropic) under his supervision. See NOTICE and LICENSE at the repository root.
+# Root packaging for the whole workflow repository: one `pip install -e .`
+# exposes the verify library under tools/ as a top-level import, which is
+# what the "make this repository's library accessible to your python
+# environment" step of WORKFLOW.md section 0, "Library access", relies on.
+#
+# Editable install (`pip install -e .`) is the supported mode.
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aidataeditor-workflow"
+version = "0.1.0"
+description = "Open-source tools and an LLM workflow specification for verifying the reproducibility of economics papers: verify (the library a case's verification script calls to compare each computed value with the printed one)."
+readme = "README.md"
+requires-python = ">=3.9"
+# The licence of the files a built wheel carries: MIT (LICENSE), the code and the verify README alike.
+# A built wheel carries the licence text (license-files under [tool.setuptools]).
+license = {text = "MIT"}
+authors = [{name = "Matthew D. Schwartz"}, {name = "Claude (Anthropic)"}]
+# verify imports the standard library only.
+dependencies = []
+
+[project.optional-dependencies]
+# numpy: tools/verify_scaffold/verify_receipts_template.py imports it, and some tests of tools/verify run only
+# where it is installed.
+dev = ["pytest", "numpy"]
+
+[project.urls]
+Repository = "https://github.com/MetaEconomics/AIDataEditorWorkflow"
+
+[tool.setuptools]
+packages = ["verify"]
+# the licence text a built wheel carries in its .dist-info
+license-files = ["LICENSE"]
+
+[tool.setuptools.package-dir]
+# the verify library (tools/verify), imported as `tools.verify` from the repository root or as `verify` from this
+# install. It runs from a checkout: the variable VERIFY_LIB names the Workflow checkout root, the legs load
+# tools/ledger/ledger_validate.py from under it (or from beside the package in the source tree), and
+# verify_require() refuses a copy imported from site-packages by name (VERIFY-LIBRARY-MISSING); the installed
+# copy serves `import verify` for the clock, the log writer and the pin, and `python -m verify` as the command
+# line. Its R, MATLAB/Octave, Stata and test files are installed with it (package-data below).
+verify = "tools/verify"
+
+[tool.setuptools.package-data]
+verify = ["verify_lib.R", "README.md", "matlab/**", "ado/**", "tests/**"]

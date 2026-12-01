@@ -1,0 +1,4 @@
+native leg: ./model (cwd=code/fortran)
+ reading parameters
+ solving ... converged after 23 iterations
+STOP 0

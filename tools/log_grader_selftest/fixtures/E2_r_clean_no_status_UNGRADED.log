@@ -1,0 +1,3 @@
+R leg: estimate.R
+Loading required package: fixest
+estimation done; table written to output/table1.tex

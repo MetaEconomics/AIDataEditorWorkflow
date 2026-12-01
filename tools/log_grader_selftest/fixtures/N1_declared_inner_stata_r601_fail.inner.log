@@ -1,0 +1,7 @@
+. do "main_leg.do"
+. use "Data/xqpanel", clear
+file Data/xqpanel.dta not found
+r(601);
+
+end of do-file
+r(601);

@@ -1,0 +1,14 @@
+# r_env_provision manifest -- CRAN snapshot 2023-02-22
+# repo: https://packagemanager.posit.co/cran/2023-02-22 ; versions resolved from that snapshot's src/contrib/PACKAGES
+# source=archive rows name a CRAN Archive tarball (the package was archived before the snapshot date); source=base rows ship with R
+# provenance: public CRAN packages at the versions that snapshot serves (the archive row at the version of its CRAN Archive tarball) and packages that ship with R; package names, versions, their roles and a date only -- no data, file content or identifier of any replication package
+package	version	source	deps	note
+sandwich	3.0-2	snapshot		vcovHC / vcovCL
+lmtest	0.9-40	snapshot		coeftest (compiled)
+RcppArmadillo	0.11.4.4.0	snapshot		LinkingTo dependency of Lmoments (extRemes) pinned to the vintage: the C++11 source of that date does not build against a current RcppArmadillo (C++14 headers)
+extRemes	2.1-3	snapshot		extreme-value fits (compiled)
+car	3.1-1	snapshot		deltaMethod / linearHypothesis
+alr3	2.0.8	archive	car	archived from CRAN before the snapshot date; CRAN Archive tarball
+stats4		base		ships with R (mle)
+foreign		base		ships with R (recommended)
+nnet		base		ships with R (recommended)

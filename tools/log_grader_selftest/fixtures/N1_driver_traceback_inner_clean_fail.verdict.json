@@ -1,0 +1,69 @@
+{
+  "name": "N1_driver_traceback_inner_clean_fail",
+  "engine": "stata",
+  "log": "N1_driver_traceback_inner_clean_fail.inner.log",
+  "verdict": "FAIL",
+  "rcode": "none",
+  "cause": "N1: the python driver's transcript is not clean: 2 python error line(s) [Traceback], first at log line 3: Traceback (most recent call last):",
+  "reasons": [
+    "N1: the python driver's transcript is not clean: 2 python error line(s) [Traceback], first at log line 3: Traceback (most recent call last):"
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "PASS",
+    "rcode": null,
+    "line": 0,
+    "anchored": 0,
+    "wrapped": 0,
+    "end_of_do_file": true,
+    "eod_count": 1,
+    "eod_last_line": 7,
+    "tail_line": 7,
+    "self_closed": false,
+    "cause": "0 anchored + 0 wrapped r() lines, end of do-file at the tail, no sentinel",
+    "hits": [],
+    "sentinel_hits": [],
+    "complete": true,
+    "grammar": "stata",
+    "statements": 3
+  },
+  "exit_policy": "strict",
+  "driver": "python",
+  "driver_log": "N1_driver_traceback_inner_clean_fail.log",
+  "driver_verdict": "FAIL",
+  "driver_cause": "2 python error line(s) [Traceback], first at log line 3: Traceback (most recent call last):",
+  "driver_log_grade": {
+    "verdict": "FAIL",
+    "rcode": "error-line",
+    "line": 3,
+    "cause": "2 python error line(s) [Traceback], first at log line 3: Traceback (most recent call last):",
+    "hits": [
+      [
+        3,
+        "Traceback (most recent call last):"
+      ],
+      [
+        6,
+        "KeyError: 'outputs'"
+      ]
+    ],
+    "sentinel_hits": [],
+    "end_marker": null,
+    "complete": null,
+    "grammar": "python"
+  },
+  "inner_engine": "stata",
+  "inner_log": "N1_driver_traceback_inner_clean_fail.inner.log",
+  "inner_verdict": "PASS",
+  "nested_by": "transcript (stata opener in the named log; log named on a driver line: N1_driver_traceback_inner_clean_fail.inner.log)",
+  "engine_log_candidates": [
+    "N1_driver_traceback_inner_clean_fail.inner.log"
+  ],
+  "dofile": null,
+  "est_min_source": null
+}

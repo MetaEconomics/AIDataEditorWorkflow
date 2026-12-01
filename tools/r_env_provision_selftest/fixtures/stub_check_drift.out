@@ -1,0 +1,12 @@
+LIBPATHS /opt/selftest/vintage:/opt/hostlib:/usr/lib/R/library 
+PKG purepkg 1.2-3 1.2-2 DRIFT /opt/hostlib load-OK 
+PKG compiledpkg 1.7 1.7 CONFORM /opt/selftest/vintage load-OK 
+PKG oldpkg 2.0.8 2.0.8 CONFORM /opt/selftest/vintage load-OK 
+PKG basestats 4.4.3 - base /usr/lib/R/library load-OK 
+PKG widepkg 2.0-0 2.0-0 CONFORM /opt/hostlib LOAD-FAIL there is no package called 'firstimp' 
+PKG ghostpkg ABSENT 0.0-1 ABSENT - - 
+DEP hostdep 0.3-1 /opt/hostlib host needed-by widepkg 
+DEP firstimp ABSENT - ABSENT needed-by widepkg 
+DEPS-UNPINNED 1: hostdep=0.3-1
+SUMMARY conform=2 base=1 drift=1 absent=1 loadfail=1
+R R version 4.4.3 (2025-02-28) 

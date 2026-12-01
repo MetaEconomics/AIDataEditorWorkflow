@@ -1,0 +1,3 @@
+native leg: ./solver (cwd=code/c)
+allocating grid 4000 x 4000
+Segmentation fault (core dumped)

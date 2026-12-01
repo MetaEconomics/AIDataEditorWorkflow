@@ -1,0 +1,41 @@
+{
+  "name": "launch_stata_shell_child_cmd_path_fail",
+  "engine": "stata",
+  "log": "launch_stata_shell_child_cmd_path_fail.log",
+  "verdict": "FAIL",
+  "rcode": "launcher-line",
+  "cause": "L2/L3: 1 launcher-failure line(s) [launcher: path not found (Windows cmd)], first at log line 3: The system cannot find the path specified.",
+  "reasons": [
+    "L2/L3: 1 launcher-failure line(s) [launcher: path not found (Windows cmd)], first at log line 3: The system cannot find the path specified."
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "FAIL",
+    "rcode": "launcher-line",
+    "line": 3,
+    "anchored": 0,
+    "wrapped": 0,
+    "end_of_do_file": true,
+    "eod_count": 1,
+    "eod_last_line": 8,
+    "tail_line": 8,
+    "self_closed": false,
+    "cause": "1 launcher-failure line(s) [launcher: path not found (Windows cmd)], first at log line 3: The system cannot find the path specified.",
+    "hits": [
+      [
+        3,
+        "The system cannot find the path specified."
+      ]
+    ],
+    "sentinel_hits": [],
+    "complete": true,
+    "grammar": "stata",
+    "statements": 3
+  },
+  "exit_policy": "strict"
+}

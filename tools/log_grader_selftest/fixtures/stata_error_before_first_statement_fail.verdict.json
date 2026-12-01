@@ -1,0 +1,41 @@
+{
+  "name": "stata_error_before_first_statement_fail",
+  "engine": "stata",
+  "log": "stata_error_before_first_statement_fail.log",
+  "verdict": "FAIL",
+  "rcode": "r(601)",
+  "cause": "L2/L3: anchored r(601) at log line 3",
+  "reasons": [
+    "L2/L3: anchored r(601) at log line 3"
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "FAIL",
+    "rcode": "r(601)",
+    "line": 3,
+    "anchored": 1,
+    "wrapped": 0,
+    "end_of_do_file": false,
+    "eod_count": 0,
+    "eod_last_line": 0,
+    "tail_line": 3,
+    "self_closed": false,
+    "cause": "anchored r(601) at log line 3",
+    "hits": [
+      [
+        3,
+        "r(601);"
+      ]
+    ],
+    "sentinel_hits": [],
+    "complete": false,
+    "grammar": "stata",
+    "statements": 0
+  },
+  "exit_policy": "strict"
+}

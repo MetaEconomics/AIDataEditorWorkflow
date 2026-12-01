@@ -1,0 +1,60 @@
+AI Data Editor Workflow
+Copyright (c) 2026 Anthropic, PBC
+
+Created by Matthew D. Schwartz; code written by Claude (Anthropic) under his
+supervision. This is not an officially supported Anthropic product; it is
+maintained by Matthew D. Schwartz (https://github.com/MetaEconomics).
+The AI Data Editor project is a collaboration of Matthew D. Schwartz with Isaiah Andrews and Jesse M. Shapiro.
+
+Licensing
+---------
+This repository is released under the MIT License (see LICENSE): the code,
+the documentation pages and the test fixtures.
+Third-party components are not covered by this statement; they
+keep their own licenses and copyright notices (see THIRD_PARTY.md).
+Files that carry no header -- the JSON, log, TSV, OUT and .tex files, the
+PACKAGES_synthetic fixture and the generated summary.md files -- are part of
+the code tree and are under the MIT License as this repository's own work.
+Every file that carries an SPDX-License-Identifier line states MIT, and no
+file of this repository carries a copyleft licence (GPL, LGPL or AGPL).
+
+Provenance
+----------
+To the best of our knowledge, the tools of this repository are independent
+implementations written from public sources: the vendors' public
+documentation (manuals, help pages and reference pages) and the published
+descriptions of the file formats they read. Replication packages are the
+material the workflow audits; code and constants that their authors wrote are
+not a source of the tools. A case port that the workflow produces computes,
+in an open language, the calculations the audited article reports; it is
+written from the article, its appendix and the replication package, whose
+code is run and read to establish what was computed (WORKFLOW.md, phase 3).
+The same holds for the timing baseline that phase 5c builds where the port's
+structure departs from the original's, the mimic: it is the operator's own
+code, which performs the original calculation in the original's computational
+order and contains no text of the deposit's code (WORKFLOW.md, phase 5c).
+
+This repository contains no source code of Stata, MATLAB, SAS, GAUSS, EViews
+or Mathematica, or of the toolboxes and add-ons their vendors supply, and to
+the best of our knowledge none was read in writing it.
+
+So that the logs and programs of other software can be read, some files of
+this repository keep what those programs print or their callers write: the
+names of routines, commands, packages, modules and options, return codes and
+the short status lines that callers test for. These are taken from public
+documentation (manuals, help and reference pages, published function
+references) or from the calling programs. The code of these files is this
+repository's own, under the MIT License, and,
+to the best of our knowledge, nothing of the other software is in them beyond
+those names,
+numbers and short lines -- no code, comment or documentation text -- whether
+that software is commercial, under a copyleft licence or under no licence.
+
+Programs and packages under copyleft licences (GNU Octave and its packages, R
+and many of its packages) are external programs that the user installs
+(THIRD_PARTY.md section C).
+
+Nothing in this repository is rendered from a third-party file whose terms do
+not permit its redistribution under the licence stated in that file's header.
+THIRD_PARTY.md lists what third-party content this repository redistributes,
+with its source and its licence as found.

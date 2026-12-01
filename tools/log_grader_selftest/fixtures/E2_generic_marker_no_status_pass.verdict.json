@@ -1,0 +1,27 @@
+{
+  "name": "E2_generic_marker_no_status_pass",
+  "engine": "generic",
+  "log": "E2_generic_marker_no_status_pass.log",
+  "verdict": "PASS",
+  "rcode": "none",
+  "cause": "no last-resort error line, no sentinel, end marker present",
+  "reasons": [],
+  "advisory": [],
+  "shell_status": null,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "PASS",
+    "rcode": null,
+    "line": 0,
+    "cause": "no last-resort error line, no sentinel, end marker present",
+    "hits": [],
+    "sentinel_hits": [],
+    "end_marker": true,
+    "complete": true,
+    "grammar": "last-resort"
+  },
+  "exit_policy": "strict"
+}

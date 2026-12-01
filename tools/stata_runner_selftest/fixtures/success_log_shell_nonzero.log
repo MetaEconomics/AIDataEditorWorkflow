@@ -1,0 +1,12 @@
+synthetic batch log (runner-contract selftest fixture)
+
+. do "check_case.do"
+. use "deposit/main.dta", clear
+. quietly regress y x1 x2, vce(cluster id)
+. display _b[x1]
+-.0316
+. capture confirm file "deposit/optional.dta"
+. file open fh using "anchors.json", write replace
+. file close fh
+.
+end of do-file

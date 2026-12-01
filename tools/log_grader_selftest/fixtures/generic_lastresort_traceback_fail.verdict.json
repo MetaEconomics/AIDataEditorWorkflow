@@ -1,0 +1,38 @@
+{
+  "name": "generic_lastresort_traceback_fail",
+  "engine": "generic",
+  "log": "generic_lastresort_traceback_fail.log",
+  "verdict": "FAIL",
+  "rcode": "error-line",
+  "cause": "L2/L3: 2 last-resort error line(s) [Python traceback], first at log line 2: Traceback (most recent call last):",
+  "reasons": [
+    "L2/L3: 2 last-resort error line(s) [Python traceback], first at log line 2: Traceback (most recent call last):"
+  ],
+  "advisory": [],
+  "shell_status": 0,
+  "graded_by": "log content + runtime + outputs; exit code advisory",
+  "runtime_s": null,
+  "est_min": null,
+  "outputs": [],
+  "log_grade": {
+    "verdict": "FAIL",
+    "rcode": "error-line",
+    "line": 2,
+    "cause": "2 last-resort error line(s) [Python traceback], first at log line 2: Traceback (most recent call last):",
+    "hits": [
+      [
+        2,
+        "Traceback (most recent call last):"
+      ],
+      [
+        4,
+        "KeyError: 'inputs'"
+      ]
+    ],
+    "sentinel_hits": [],
+    "end_marker": null,
+    "complete": null,
+    "grammar": "last-resort"
+  },
+  "exit_policy": "strict"
+}

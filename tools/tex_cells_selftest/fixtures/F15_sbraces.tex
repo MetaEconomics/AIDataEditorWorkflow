@@ -1,0 +1,13 @@
+% siunitx `S` columns: non-numeric content is braced (`{(1)}`, `{(0.010)}`) and prints
+% without the braces; a plain group `{0.120}` is a number. Only `\{x\}` is a brace wrapper.
+% `12{,}345` is a thousands comma.
+\begin{tabular}{lS[table-format=1.3]S[table-format=1.3]}
+\toprule
+ & {(1)} & {(2)} \\
+\midrule
+Effect & {0.120} & 0.340 \\
+ & {(0.010)} & (0.020) \\
+ & \{0.050\} & \{0.060\} \\
+Observations & {12{,}345} & 6{,}789 \\
+\bottomrule
+\end{tabular}

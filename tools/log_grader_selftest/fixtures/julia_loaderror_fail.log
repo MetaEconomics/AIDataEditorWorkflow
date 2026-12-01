@@ -1,0 +1,6 @@
+julia leg: main.jl (cwd=code/julia)
+ERROR: LoadError: UndefVarError: `solve_model` not defined in `Main`
+Stacktrace:
+ [1] top-level scope
+   @ code/julia/main.jl:14
+in expression starting at code/julia/main.jl:14

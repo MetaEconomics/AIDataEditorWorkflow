@@ -1,0 +1,12 @@
+% Panel headers spanning columns, partial rules, and a \multicolumn inside a data row.
+\begin{tabular}{l*{4}{c}}
+\toprule
+ & \multicolumn{2}{c}{Panel A} & \multicolumn{2}{c}{Panel B} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+ & (1) & (2) & (3) & (4) \\
+\midrule
+Effect & 1.10 & 2.20 & 3.30 & 4.40 \\
+ & (0.10) & (0.20) & (0.30) & (0.40) \\
+Sample & \multicolumn{2}{c}{Full} & \multicolumn{2}{c}{Restricted} \\
+\bottomrule
+\end{tabular}

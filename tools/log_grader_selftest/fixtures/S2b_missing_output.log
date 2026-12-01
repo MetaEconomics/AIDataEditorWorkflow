@@ -1,0 +1,15 @@
+. do "main.do"
+. global rscript "Rscript"
+. cd "step_a"
+. shell "${rscript}" --vanilla prepare_inputs.R > prepare_log.txt 2>&1
+
+. do "clean_inputs.do"
+. use "../inputs/raw_inputs.dta", clear
+. save "../inputs/clean_inputs.dta", replace
+file ../inputs/clean_inputs.dta saved
+
+end of do-file
+
+. cd ".."
+.
+end of do-file

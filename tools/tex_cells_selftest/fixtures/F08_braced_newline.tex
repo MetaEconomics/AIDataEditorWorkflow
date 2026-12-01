@@ -1,0 +1,9 @@
+% A `\\` inside a braced \multicolumn p-column is cell content, not a row end; a nested
+% \makecell carries one too. Each row still has exactly three cells.
+\begin{tabular}{lcc}
+\toprule
+ & \multicolumn{1}{p{3cm}}{First line \\ second line} & \makecell{Top \\ bottom} \\
+\midrule
+Estimate & 0.5 & 0.6 \\
+\bottomrule
+\end{tabular}

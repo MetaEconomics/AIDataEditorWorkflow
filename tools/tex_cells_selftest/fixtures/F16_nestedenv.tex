@@ -1,0 +1,9 @@
+% A `\\` or `&` inside a nested non-table environment (array, cases) or a \parbox is cell
+% content, not a row end or a cell separator; the terminal cell of each row is still read.
+\begin{tabular}{lcc}
+\toprule
+Case & $\begin{array}{c} a \\ b \end{array}$ & 0.500 \\
+Piecewise & $\begin{cases} 1 & x>0 \\ 0 & x\le 0 \end{cases}$ & 0.600 \\
+Box & \parbox{2cm}{first \\ second} & 0.700 \\
+\bottomrule
+\end{tabular}

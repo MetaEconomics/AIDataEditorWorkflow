@@ -1,0 +1,7 @@
+# synthetic resolved manifest for the CLI stub tests
+package	version	source	deps	note
+purepkg	1.2-2	snapshot		
+compiledpkg	1.7	snapshot		
+oldpkg	2.0.8	archive	basepkg2	
+basestats		base		
+widepkg	2.0-0	snapshot		

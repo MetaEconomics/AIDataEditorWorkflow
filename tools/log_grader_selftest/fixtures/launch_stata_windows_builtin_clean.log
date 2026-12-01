@@ -1,0 +1,7 @@
+. do "cleanup_leg.do"
+. !del temp_inputs.dta
+sh: 1: del: not found
+. use "Data/analysis", clear
+. erase "Data/temp_panel.dta"
+
+end of do-file

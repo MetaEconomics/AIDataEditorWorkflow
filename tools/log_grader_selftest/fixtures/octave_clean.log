@@ -1,0 +1,4 @@
+octave leg: solve.m (cwd=code/matlab)
+warning: function ./shims/round.m shadows a core library function
+iteration 40: residual 1.2e-09
+wrote output/solution.mat
